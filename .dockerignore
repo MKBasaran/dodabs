@@ -1,0 +1,11 @@
+# Build allowlist: only these files reach the image.
+**
+!Dockerfile
+!.dockerignore
+!requirements-image.txt
+!harness/
+!harness/*.py
+!tests/
+!tests/*.py
+!devtools/
+!devtools/*.py
